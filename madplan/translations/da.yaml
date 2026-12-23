@@ -1,0 +1,15 @@
+configuration:
+  tailscale:
+    name: Brug Tailscale
+    description: Giver appen sin egen HTTPS-adresse, som også virker uden for hjemmet.
+  tailscale_hostname:
+    name: Navn på Tailscale
+    description: Første del af adressen, fx madplan i https://madplan.eksempel.ts.net.
+  tailscale_auth_key:
+    name: Tailscale-nøgle (valgfri)
+    description: Lad feltet være tomt for at logge ind med linket i loggen i stedet.
+  tailscale_debug:
+    name: Vis Tailscales egen log
+    description: Kun til fejlsøgning.
+network:
+  8080/tcp: Appen på hjemmenettet, uden Tailscale

@@ -1,0 +1,29 @@
+name: Madplan
+version: "1.0.0"
+slug: madplan
+description: Opskrifter, ugens madplan og en samlet indkøbsliste
+url: https://github.com/MaVinther/madplan-addon
+# The image is built by GitHub Actions in the code repository; its tag is always the version above.
+image: ghcr.io/mavinther/madplan
+arch:
+  - aarch64
+startup: application
+boot: auto
+webui: "http://[HOST]:[PORT:8080]"
+watchdog: "http://[HOST]:[PORT:8080]/api/health"
+ports:
+  8080/tcp: 8080
+# The database must not change while it is copied, so the app is stopped for a moment during backup.
+backup: cold
+map:
+  # The app's own folder: put import.db here to move an existing database in.
+  - type: app_config
+    read_only: false
+options:
+  tailscale: true
+  tailscale_hostname: madplan
+schema:
+  tailscale: bool
+  tailscale_hostname: "match(^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$)"
+  tailscale_auth_key: "password?"
+  tailscale_debug: "bool?"

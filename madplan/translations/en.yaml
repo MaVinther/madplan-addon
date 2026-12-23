@@ -1,0 +1,15 @@
+configuration:
+  tailscale:
+    name: Use Tailscale
+    description: Gives the app its own HTTPS address that also works away from home.
+  tailscale_hostname:
+    name: Name on Tailscale
+    description: The first part of the address, e.g. madplan in https://madplan.example.ts.net.
+  tailscale_auth_key:
+    name: Tailscale auth key (optional)
+    description: Leave empty to log in with the link in the log instead.
+  tailscale_debug:
+    name: Show Tailscale's own log
+    description: Only for troubleshooting.
+network:
+  8080/tcp: The app on the home network, without Tailscale
