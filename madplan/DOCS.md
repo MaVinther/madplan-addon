@@ -11,6 +11,15 @@
 
 Første gang adressen åbnes, kan det tage op til et minut, mens certifikatet hentes.
 
+## Installér på telefonen
+
+Åbn `https://`-adressen på telefonen.
+
+- **iPhone (Safari):** Del-knappen → *Føj til hjemmeskærm*.
+- **Android (Chrome):** menuen ⋮ → *Installér app* eller *Føj til startskærm*.
+
+Åbn appen én gang med forbindelse. Derefter kan ugen, indkøbslisten og ugens opskrifter bruges uden forbindelse.
+
 ## Uden Tailscale
 
 På hjemmenettet kan appen altid åbnes på `http://<Home Assistants adresse>:8080`. Appen har intet login, så alle på hjemmenettet kan bruge den. Porten kan slås fra under *Netværk* i indstillingerne. Åbn aldrig porten i routeren.
