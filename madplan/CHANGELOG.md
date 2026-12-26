@@ -1,5 +1,9 @@
 # Ændringer
 
+## 1.1.1
+
+- Varer, I selv skriver på indkøbslisten, kommer under den rigtige afdeling. Appen bruger jeres egne ingredienser og en indbygget liste med almindelige varer.
+
 ## 1.1.0
 
 - Appen kan installeres på telefonen og åbner i fuld skærm.
