@@ -1,5 +1,9 @@
 # Ændringer
 
+## 1.1.2
+
+- Indkøbslisten advarer ikke længere om manglende portioner for opskrifter med status Idé eller uden ingredienser.
+
 ## 1.1.1
 
 - Varer, I selv skriver på indkøbslisten, kommer under den rigtige afdeling. Appen bruger jeres egne ingredienser og en indbygget liste med almindelige varer.
